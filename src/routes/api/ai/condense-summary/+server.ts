@@ -34,7 +34,7 @@ export const POST: RequestHandler = async (event) => {
 
 ${cleanText}`;
 
-		const response = await platform.env.AI.run('@cf/meta/llama-3.1-8b-instruct-fp8', {
+		const response = await platform.env.AI.run('@cf/google/gemma-4-26b-a4b-it', {
 			messages: [{ role: 'user', content: prompt }]
 		});
 
